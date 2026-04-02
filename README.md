@@ -3,13 +3,15 @@
 **PhonAgent** lets you build smart agents on your Android phone — no coding needed.
 Set a trigger (time, location, WiFi, battery…), attach an action (SMS, Telegram, notification, torch…), and your phone does the rest — silently, in the background, for free.
 
-> No cloud. No subscription. No account needed. 100% offline.
+💚 Free Forever
+
+All features — including SMS actions, geofencing, Telegram, and all triggers — are completely free with no limits. No Pro tier, no paywall, no ads. Pro badge is dead UI code, please ignore it.
 
 ---
 
 ## 📲 Download
 
-[![Download APK](https://img.shields.io/badge/Download%20APK-Latest%20Release-brightgreen?style=for-the-badge&logo=android)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download%20APK-Latest%20Release-brightgreen?style=for-the-badge&logo=android)](https://github.com/wild-coder-ux/PhonAgent/releases/latest)
 
 > **Installation:** Settings → Security → enable **Install from unknown sources** → open the APK.
 
@@ -81,9 +83,6 @@ Arabic · Bengali · Chinese (Simplified) · Chinese (Traditional) · English ·
 | Build | Gradle + R8 (minified release) |
 | Networking | Webhook via HTTPS only |
 
-No Firebase. No ads. No third-party analytics.
-
----
 
 ## 🐛 Bug Reports & Feedback
 
