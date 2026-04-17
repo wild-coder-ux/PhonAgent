@@ -53,14 +53,6 @@ Create an **agent** = one trigger + one action.
 
 ---
 
-## 🌍 22 Languages Supported
-
-PhonAgent automatically uses your phone's system language. No in-app switching needed.
-
-Arabic · Bengali · Chinese (Simplified) · Chinese (Traditional) · English · French · German · Hindi · Indonesian · Italian · Japanese · Korean · Malay · Portuguese · Russian · Spanish · Swahili · Tamil · Thai · Turkish · Urdu · Vietnamese
-
----
-
 ## 📋 Requirements
 
 - Android 5.0+ (API 21)
